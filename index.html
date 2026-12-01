@@ -173,7 +173,7 @@ const savePrefs=()=>{try{localStorage.setItem(KEY+'-p',JSON.stringify(prefs))}ca
 
 // ================= ECONOMY (shared with tools/sim.js) =================
 // Skill tree node positions, precomputed by tools/layout.js
-const LAYOUT={"core":[0,0],"b_dmg_1":[0.21,-1.44],"b_dmg_2":[0.42,-2.86],"b_dmg_3":[0.64,-4.3],"b_dmg_4":[1.51,-5.07],"b_dmg_5":[1.54,-6.22],"b_dmg_6":[0.31,-6.73],"b_dmg_7":[-0.29,-7.73],"b_dmg_8":[-0.27,-8.87],"b_dmg_9":[0.8,-9.24],"b_dmg_10":[2.17,-9.34],"b_dmg_11":[2.32,-10.52],"b_dmg_12":[1.04,-10.98],"b_rate_1":[-0.5,-4.75],"b_rate_2":[-1.42,-5.54],"b_rate_3":[-2.14,-6.5],"b_rate_4":[-3.3,-6.53],"b_rate_5":[-4.26,-7.16],"b_rate_6":[-4.86,-8.13],"b_rate_7":[-5.63,-8.97],"b_rate_8":[-6.4,-9.77],"b_crit_1":[1.86,-4.05],"b_crit_2":[2.9,-4.69],"b_crit_3":[3.67,-5.62],"b_crit_4":[4.82,-5.5],"b_crit_5":[5.9,-5.86],"b_crit_6":[6.86,-6.45],"w_bubble":[0.65,-5.72],"b_pierce_1":[-2.26,-7.69],"b_pierce_2":[-2.48,-8.86],"b_pierce_3":[-2.64,-10.03],"b_pierce_4":[-3.7,-10.5],"b_pierce_5":[-4.52,-11.25],"b_splash_1":[3.82,-6.81],"b_splash_2":[4.26,-7.9],"b_splash_3":[4.92,-8.87],"b_splash_4":[6.07,-8.79],"b_splash_5":[7.17,-9.05],"w_shot":[1.22,-7.2],"b_size_1":[-2.29,-11.15],"b_size_2":[-2.42,-12.32],"b_size_3":[-2.06,-13.44],"b_size_4":[-1.26,-12.66],"b_size_5":[-0.24,-13.08],"b_chain_1":[5.08,-10.03],"b_chain_2":[5.64,-11.05],"b_chain_3":[5.64,-12.21],"b_chain_4":[4.53,-12.17],"b_chain_5":[3.47,-11.89],"w_beam":[1.52,-8.5],"b_over_1":[1.44,-10.04],"b_over_2":[1.93,-11.5],"b_over_3":[2.12,-12.82],"b_over_4":[1.03,-12.69],"b_over_5":[1.19,-13.78],"b_over_6":[1.6,-15.1],"b_over_7":[1.15,-16.22],"b_over_8":[0.79,-17.33],"b_over_9":[0.79,-18.49],"b_over_10":[0.87,-19.64],"b_over_11":[0.95,-20.79],"b_over_12":[0.96,-21.94],"b_over_13":[0.87,-23.05],"b_over_14":[0.75,-24.19],"b_over_15":[0.72,-25.31],"b_over_16":[0.82,-26.43],"b_multi_1":[-1.53,-14.49],"b_multi_2":[-0.45,-14.92],"b_multi_3":[0.7,-14.66],"b_syrup_1":[5.45,-13.34],"b_syrup_2":[4.43,-13.87],"b_syrup_3":[3.36,-14.35],"b_syrup_4":[4.21,-15.18],"b_syrup_5":[5.11,-15.9],"b_nova_1":[2.14,-14.17],"b_nova_2":[2.69,-15.24],"b_nova_3":[2.99,-16.39],"b_nova_4":[3.25,-17.51],"b_nova_5":[3.26,-18.62],"v_str_1":[-1.26,-0.16],"v_str_2":[-2.49,-0.36],"v_str_3":[-3.74,-0.57],"v_str_4":[-4.8,-0.84],"v_str_5":[-5.65,-1.51],"v_str_6":[-6.48,-0.83],"v_rad_1":[-4.23,-1.77],"v_rad_2":[-5.27,-2.51],"v_rad_3":[-6.57,-2.42],"v_rad_4":[-6.31,-3.58],"v_rad_5":[-6.27,-4.69],"v_hop_1":[-4.77,0.23],"v_hop_2":[-6.04,0.29],"v_hop_3":[-7.28,-0.11],"v_hop_4":[-8.44,0.01],"v_hop_5":[-8.85,1.37],"v_hop_6":[-9.38,2.39],"v_hop_7":[-10.25,3.13],"v_hop_8":[-11.11,3.82],"v_twin_1":[-7.59,-3.04],"v_twin_2":[-8.62,-3.56],"v_mag_1":[-7.42,-1.41],"v_mag_2":[-8.61,-1.68],"v_mag_3":[-9.81,-1.95],"v_mag_4":[-10.96,-2.16],"v_mag_5":[-11.75,-1.05],"v_bot_1":[-7.95,0.87],"v_bot_2":[-9.35,0.47],"v_bot_3":[-10.41,-0.04],"v_bot_4":[-11.24,0.77],"v_bot_5":[-12.16,1.43],"v_bot_6":[-13.04,2.14],"v_time_1":[-9.69,-3.13],"v_time_2":[-10.66,-3.77],"v_time_3":[-11.67,-3.22],"v_time_4":[-12.7,-2.83],"v_time_5":[-12.85,-1.46],"v_storm":[-10.74,-1.19],"v_comp_1":[-12,-2.06],"v_comp_2":[-13.51,-2.23],"v_comp_3":[-14.69,-2.3],"v_comp_4":[-15.86,-2.31],"v_comp_5":[-17.02,-2.28],"v_comp_6":[-18.18,-2.19],"v_comp_7":[-19.33,-2.04],"v_comp_8":[-20.46,-1.85],"v_comp_9":[-21.59,-1.63],"v_comp_10":[-22.71,-1.39],"v_comp_11":[-23.83,-1.14],"v_comp_12":[-24.91,-0.89],"f_press_1":[1.36,0.26],"f_press_2":[2.66,0.67],"f_press_3":[3.96,1.11],"f_press_4":[5.05,1],"f_press_5":[5.95,1.65],"f_press_6":[6.49,0.7],"f_press_7":[7.05,1.69],"f_press_8":[7.59,0.73],"f_press_9":[8.68,0.69],"f_press_10":[8.59,1.78],"f_val_1":[4.56,0.01],"f_val_2":[5.56,-0.71],"f_val_3":[6.74,-1.06],"f_val_4":[7.85,-0.64],"f_val_5":[8.8,-1.66],"f_val_6":[9.29,-2.69],"f_val_7":[9.85,-3.65],"f_val_8":[10.97,-3.78],"f_val_9":[11.91,-3.14],"f_val_10":[13.19,-2.5],"f_val_11":[14.36,-2.53],"f_val_12":[15.31,-3.16],"f_val_13":[15.99,-4.08],"f_val_14":[16.58,-5.02],"f_belt_1":[4.95,2.1],"f_belt_2":[6.18,2.81],"f_belt_3":[7.45,3.36],"f_belt_4":[8.46,3.91],"f_belt_5":[9.44,4.44],"f_stuff_1":[7.78,-1.61],"f_stuff_2":[8.89,-0.62],"f_stuff_3":[9.72,0.35],"f_stuff_4":[10.57,-0.5],"f_stuff_5":[11.37,-1.35],"f_stuff_6":[12.22,-2.17],"f_stuff_7":[12.87,-3.46],"f_stuff_8":[13.27,-4.54],"f_press2":[8.92,2.82],"f_label_1":[9.7,1.67],"f_label_2":[10.9,1.3],"f_label_3":[12.07,0.92],"f_label_4":[13.08,1.29],"f_label_5":[14.08,0.92],"f_label_6":[15.1,1.3],"f_label_7":[16.36,1.33],"f_label_8":[17.46,0.95],"f_gold_1":[10.25,3.09],"f_gold_2":[11.57,3.28],"f_gold_3":[12.9,3.23],"f_gold_4":[13.16,4.38],"f_gold_5":[13.56,5.41],"f_ot_1":[12.37,2.13],"f_ot_2":[13.48,2.31],"f_ot_3":[14.58,2.22],"f_ot_4":[15.38,3.21],"f_ot_5":[15.91,4.24],"f_brand_1":[13.19,0.19],"f_brand_2":[14.48,-0.07],"f_brand_3":[15.66,0.52],"f_brand_4":[16.43,-0.41],"f_brand_5":[17.4,-1.07],"f_brand_6":[18.47,-1.53],"f_brand_7":[19.53,-2.01],"f_brand_8":[20.57,-2.51],"f_brand_9":[21.59,-3.03],"f_brand_10":[22.58,-3.54],"f_press3":[14.31,3.15],"f_export_1":[15.64,2.15],"f_export_2":[16.88,2.5],"f_export_3":[18.11,2.62],"f_export_4":[19.33,2.55],"f_export_5":[20.55,2.47],"f_export_6":[21.75,2.41],"f_export_7":[22.95,2.37],"f_export_8":[24.14,2.35],"f_export_9":[25.33,2.35],"f_export_10":[26.51,2.35],"f_export_11":[27.68,2.35],"f_export_12":[28.84,2.35],"f_export_13":[29.99,2.34],"f_export_14":[31.1,2.31],"c_lure_1":[0.58,1.19],"c_lure_2":[1.35,2.25],"c_lure_3":[2.2,3.27],"c_lure_4":[1.42,3.96],"c_lure_5":[2.81,4.17],"c_lure_6":[3.64,5.52],"c_mint":[2.09,4.73],"c_shift_1":[3.4,3.15],"c_shift_2":[4.43,3.77],"c_shift_3":[5.06,4.8],"c_shift_4":[5.7,5.79],"c_shift_5":[5.85,6.96],"c_shift_6":[5.87,8.07],"c_shiny_1":[3.64,4.62],"c_shiny_2":[2.67,5.57],"c_shiny_3":[2.59,6.67],"c_shiny_4":[1.56,7.03],"c_shiny_5":[1.61,8.12],"c_butter":[1.17,5.65],"c_combo_1":[4.64,6],"c_combo_2":[4.41,7.21],"c_combo_3":[4.13,8.41],"c_combo_4":[3.14,7.93],"c_combo_5":[2.63,8.91],"c_combo_6":[2.85,10.27],"c_grape":[0.5,6.74],"c_horde_1":[3.47,9.44],"c_horde_2":[2,9.69],"c_horde_3":[0.97,9.03],"c_mama":[0.25,8.01],"c_rainbow":[-0.89,8],"c_rain_1":[-0.42,9.01],"c_rain_2":[-0.65,10.17],"c_rain_3":[-0.62,11.33],"c_rain_4":[-0.5,12.47],"c_rain_5":[-0.34,13.59],"a_sentry":[6.52,4.46],"a_rate_1":[6.81,5.65],"a_rate_2":[7.34,6.73],"a_rate_3":[7.91,7.77],"a_rate_4":[7.59,8.89],"a_rate_5":[7.52,10.03],"a_rate_6":[7.98,11.05],"a_rate_7":[8.62,11.99],"a_rate_8":[9.3,12.87],"a_more_1":[7.66,4.98],"a_more_2":[8.61,5.78],"a_more_3":[9.44,6.67],"a_dmg_1":[9.07,7.8],"a_dmg_2":[9.57,8.86],"a_dmg_3":[10.27,9.78],"a_dmg_4":[10.74,10.72],"a_dmg_5":[11.23,9.43],"a_dmg_6":[12.58,9.72],"a_dmg_7":[13.67,10.15],"a_dmg_8":[14.53,10.92],"a_dmg_9":[15.24,11.83],"a_dmg_10":[15.94,12.73],"a_dmg_11":[16.66,13.63],"a_dmg_12":[17.36,14.48],"a_aim_1":[10.58,7.04],"a_aim_2":[11.54,7.74],"a_aim_3":[12.03,8.83],"a_auto_1":[11.66,10.23],"a_auto_2":[12.07,11.34],"a_auto_3":[12.55,12.39],"a_auto_4":[13.2,13.33],"a_auto_5":[13.9,14.22],"p_core":[0,0],"p_mult_1":[0.14,-1.17],"p_mult_2":[0.27,-2.32],"p_mult_3":[0.4,-3.48],"p_mult_4":[1,-4.5],"p_mult_5":[0.11,-5.62],"p_mult_6":[-0.34,-6.68],"p_mult_7":[-0.53,-7.78],"p_mult_8":[-0.51,-8.91],"p_mult_9":[-0.36,-10.04],"p_mult_10":[-0.15,-11.13],"p_dmg_1":[-0.97,-0.65],"p_dmg_2":[-1.35,-1.74],"p_dmg_3":[-1.96,-2.73],"p_dmg_4":[-2.89,-3.46],"p_dmg_5":[-4.13,-2.73],"p_dmg_6":[-5.16,-2.21],"p_dmg_7":[-6.29,-2.35],"p_dmg_8":[-7.35,-2.75],"p_dmg_9":[-8.37,-3.26],"p_dmg_10":[-9.35,-3.82],"p_cash_1":[1.1,-0.4],"p_cash_2":[1.71,-1.39],"p_cash_3":[2.54,-2.22],"p_cash_4":[3.56,-2.83],"p_cash_5":[4.61,-3.22],"p_ticket_1":[0.03,-4.6],"p_ticket_2":[1.12,-5.52],"p_ticket_3":[1.72,-6.5],"p_ticket_4":[2.03,-7.6],"p_ticket_5":[2.11,-8.73],"p_ticket_6":[2.11,-9.84],"p_cheap_1":[-0.87,-3.36],"p_cheap_2":[-1.5,-4.35],"p_cheap_3":[-2.21,-5.26],"p_cheap_4":[-2.77,-6.25],"p_cheap_5":[-3.07,-7.34],"p_value_1":[1.62,-3.09],"p_value_2":[2.42,-3.95],"p_value_3":[3.25,-4.76],"p_value_4":[4.01,-5.61],"p_value_5":[4.82,-6.39],"p_staff_1":[3.64,-1.73],"p_staff_2":[4.64,-1.12],"p_staff_3":[5.77,-1.05],"p_staff_4":[6.87,-1.37],"p_staff_5":[7.93,-1.77],"p_keep":[2.76,-1.07],"p_crit_1":[-3.13,-2.51],"p_crit_2":[-3.88,-3.72],"p_crit_3":[-4.61,-4.61],"p_crit_4":[-5.68,-5],"p_crit_5":[-6.79,-5.2],"p_auto":[-2.44,-1.66],"p_shift_1":[-0.93,0.71],"p_shift_2":[-1.57,1.65],"p_shift_3":[-1.85,2.77],"p_shift_4":[-2.91,2.27],"p_shift_5":[-3.85,1.62],"p_hop_1":[0.72,0.9],"p_hop_2":[0.54,1.99],"p_hop_3":[0.41,3.13],"p_hop_4":[1.57,2.93],"p_hop_5":[2.68,2.65],"p_spawn_1":[-0.79,3.32],"p_spawn_2":[-1.18,4.42],"p_spawn_3":[-1.45,5.55],"p_spawn_4":[-1.05,6.58],"p_spawn_5":[0.36,6.69],"p_combo_1":[-2.83,3.39],"p_combo_2":[-3.55,4.27],"p_combo_3":[-3.54,5.42],"p_combo_4":[-4.68,5.53],"p_combo_5":[-5.79,5.34],"p_bots_1":[1.19,3.97],"p_bots_2":[1.77,4.95],"p_bots_3":[0.79,5.5],"p_gold_1":[-2.54,6.04],"p_gold_2":[-2.85,7.18],"p_gold_3":[-2.99,8.36],"p_gold_4":[-4.13,8.12],"p_gold_5":[-5.24,7.93],"p_shiny_1":[-0.31,5.91],"p_shiny_2":[-0.39,7.35],"p_shiny_3":[-0.63,8.45],"p_shiny_4":[-1.04,9.44],"p_shiny_5":[-0.2,10.08],"p_slot_1":[0.39,9.16],"p_slot_2":[0.82,10.32],"p_slot_3":[-0.13,11.16],"p_slot_4":[0.47,12.14],"p_slot_5":[1.45,12.71],"p_sentry_1":[-3.33,9.49],"p_sentry_2":[-2.8,10.54],"p_boss_1":[-1.87,8.76],"p_boss_2":[-1.96,10.01],"p_boss_3":[-2.27,11.39],"p_exit":[-1.37,10.88]};
+const LAYOUT={"core":[0,0],"b_dmg_1":[0.2,-1.57],"b_dmg_2":[0.4,-3.13],"b_dmg_3":[0.6,-4.7],"b_dmg_4":[1.35,-5.55],"b_dmg_5":[2.21,-6.29],"b_dmg_6":[1.26,-6.84],"b_dmg_7":[0.09,-7.34],"b_dmg_8":[0.43,-8.73],"b_dmg_9":[0.76,-9.85],"b_dmg_10":[2.09,-9.95],"b_dmg_11":[2.3,-11.11],"b_dmg_12":[1.08,-11.68],"b_dmg_13":[0.27,-12.5],"b_dmg_14":[0.09,-13.64],"b_dmg_15":[-0.18,-14.81],"b_dmg_16":[-0.43,-16.22],"b_dmg_17":[-0.18,-17.65],"b_dmg_18":[-1.48,-18.09],"b_dmg_19":[-2.27,-18.94],"b_dmg_20":[-2.53,-20.05],"b_rate_1":[-0.55,-4.97],"b_rate_2":[-1.36,-5.82],"b_rate_3":[-1.78,-7.27],"b_rate_4":[-2.88,-7.74],"b_rate_5":[-3.91,-8.29],"b_rate_6":[-4.79,-9.03],"b_rate_7":[-5.69,-9.74],"b_rate_8":[-6.6,-10.38],"b_crit_1":[1.89,-4.6],"b_crit_2":[3.03,-5.14],"b_crit_3":[4.02,-5.94],"b_crit_4":[5.11,-6.3],"b_crit_5":[6,-7.02],"b_crit_6":[6.89,-7.68],"w_bubble":[0.35,-6.28],"b_pierce_1":[-2.08,-8.51],"b_pierce_2":[-2.43,-9.73],"b_pierce_3":[-2.94,-11.17],"b_pierce_4":[-4.04,-11.58],"b_pierce_5":[-4.97,-12.23],"b_splash_1":[4.4,-7.14],"b_splash_2":[5.08,-8.16],"b_splash_3":[5.84,-9.15],"b_splash_4":[6.97,-9.39],"b_splash_5":[7.99,-9.83],"w_shot":[0.9,-7.82],"b_size_1":[-2.91,-12.41],"b_size_2":[-2.86,-13.64],"b_size_3":[-1.95,-14.46],"b_size_4":[-1.84,-13.29],"b_size_5":[-0.97,-13.93],"b_chain_1":[6.29,-10.27],"b_chain_2":[6.8,-11.35],"b_chain_3":[7.25,-12.45],"b_chain_4":[7.69,-13.39],"b_chain_5":[6.38,-12.94],"w_beam":[1.46,-9.1],"b_over_1":[1.39,-10.68],"b_over_2":[2.02,-12.12],"b_over_3":[2.51,-13.38],"b_over_4":[1.44,-13.73],"b_over_5":[1.15,-14.84],"b_over_6":[1.29,-16.19],"b_over_7":[0.41,-16.85],"b_over_8":[-0.94,-17.18],"b_over_9":[-0.56,-18.58],"b_over_10":[0.01,-19.61],"b_over_11":[0.36,-20.71],"b_over_12":[0.49,-21.85],"b_over_13":[0.4,-22.96],"b_over_14":[0.18,-24.09],"b_over_15":[0.06,-25.19],"b_over_16":[0.21,-26.32],"b_over_17":[0.65,-27.35],"b_over_18":[1.13,-28.38],"b_over_19":[1.25,-29.48],"b_over_20":[0.9,-30.56],"b_over_21":[0.52,-31.61],"b_over_22":[0.51,-32.74],"b_over_23":[0.89,-33.81],"b_over_24":[1.41,-34.79],"b_multi_1":[-1.03,-15.35],"b_multi_2":[0.45,-15.6],"b_multi_3":[1.99,-15.43],"b_syrup_1":[6.78,-13.85],"b_syrup_2":[5.84,-14.6],"b_syrup_3":[4.82,-15.27],"b_syrup_4":[5.84,-15.88],"b_syrup_5":[6.9,-16.31],"b_nova_1":[3.23,-14.91],"b_nova_2":[2.91,-16.17],"b_nova_3":[2.81,-17.4],"b_nova_4":[3.51,-18.17],"b_nova_5":[2.13,-18.15],"v_str_1":[-1.33,-0.15],"v_str_2":[-2.64,-0.32],"v_str_3":[-3.98,-0.55],"v_str_4":[-5.06,-0.66],"v_str_5":[-6.14,-0.57],"v_str_6":[-7.22,-0.63],"v_str_7":[-8.45,-0.28],"v_str_8":[-9.49,0.11],"v_str_9":[-9.88,-0.88],"v_str_10":[-10.55,-0.03],"v_rad_1":[-4.71,-1.65],"v_rad_2":[-5.93,-2.02],"v_rad_3":[-7.21,-2.13],"v_rad_4":[-7.16,-3.27],"v_rad_5":[-8.18,-3.8],"v_rad_6":[-9.28,-2.95],"v_rad_7":[-10.22,-3.97],"v_rad_8":[-10.57,-5.07],"v_hop_1":[-4.97,0.39],"v_hop_2":[-6.27,0.53],"v_hop_3":[-7.6,0.33],"v_hop_4":[-8.7,0.78],"v_hop_5":[-9.01,2.04],"v_hop_6":[-9.02,3.17],"v_hop_7":[-10.11,2.83],"v_hop_8":[-11.49,2.95],"v_hop_9":[-12.56,3.36],"v_hop_10":[-13.91,2.92],"v_hop_11":[-15.06,2.93],"v_hop_12":[-16.13,3.31],"v_twin_1":[-8.25,-2.77],"v_twin_2":[-9.2,-3.84],"v_mag_1":[-8.05,-1.21],"v_mag_2":[-9.22,-1.7],"v_mag_3":[-10.54,-1.7],"v_mag_4":[-11.64,-1.64],"v_mag_5":[-12.46,-0.61],"v_bot_1":[-8.13,1.49],"v_bot_2":[-9.69,1.2],"v_bot_3":[-11.1,0.87],"v_bot_4":[-12.29,0.63],"v_bot_5":[-13.47,0.64],"v_bot_6":[-14.58,0.57],"v_time_1":[-10.33,-2.92],"v_time_2":[-11.49,-3.1],"v_time_3":[-12.61,-2.8],"v_time_4":[-13.24,-3.76],"v_time_5":[-14.03,-4.55],"v_storm":[-11.43,-0.63],"v_comp_1":[-12.66,-1.61],"v_comp_2":[-13.89,-1.78],"v_comp_3":[-15.1,-1.96],"v_comp_4":[-16.11,-1.34],"v_comp_5":[-17.24,-1.01],"v_comp_6":[-18.4,-1.07],"v_comp_7":[-19.56,-1.16],"v_comp_8":[-20.72,-1.22],"v_comp_9":[-21.87,-1.24],"v_comp_10":[-22.99,-1.17],"v_comp_11":[-24.12,-0.97],"v_comp_12":[-25.2,-0.58],"v_comp_13":[-26.21,-0.05],"v_comp_14":[-27.19,0.49],"v_comp_15":[-28.26,0.89],"v_comp_16":[-29.39,1.07],"v_comp_17":[-30.52,1.11],"v_comp_18":[-31.63,1.12],"f_press_1":[1.41,0.32],"f_press_2":[2.77,0.76],"f_press_3":[4.12,1.23],"f_press_4":[5.21,1.08],"f_press_5":[6.3,1.26],"f_press_6":[7.37,1.06],"f_press_7":[7.73,2.09],"f_press_8":[8.61,1.42],"f_press_9":[9.48,2.1],"f_press_10":[10.45,2.8],"f_press_11":[11.52,3.08],"f_press_12":[12.59,2.99],"f_press_13":[11.94,2.1],"f_press_14":[12.93,1.66],"f_press_15":[14.11,0.88],"f_press_16":[15.2,0.87],"f_val_1":[4.7,0.11],"f_val_2":[5.64,-0.69],"f_val_3":[6.75,-1.24],"f_val_4":[7.21,-0.31],"f_val_5":[7.74,-1.57],"f_val_6":[8.78,-2.06],"f_val_7":[9.76,-2.58],"f_val_8":[10.59,-3.31],"f_val_9":[11.69,-3.26],"f_val_10":[13.1,-3.07],"f_val_11":[14.13,-3.65],"f_val_12":[15,-4.4],"f_val_13":[15.8,-5.17],"f_val_14":[16.74,-5.82],"f_val_15":[17.8,-6.24],"f_val_16":[18.93,-6.37],"f_val_17":[20.04,-6.42],"f_val_18":[21.14,-6.72],"f_val_19":[22.07,-7.37],"f_val_20":[22.85,-8.17],"f_belt_1":[5.23,2.18],"f_belt_2":[6.45,2.95],"f_belt_3":[7.73,3.61],"f_belt_4":[7.89,4.67],"f_belt_5":[8.75,4.01],"f_stuff_1":[8.16,-0.65],"f_stuff_2":[9.26,-0.16],"f_stuff_3":[10.26,0.51],"f_stuff_4":[10.94,-0.47],"f_stuff_5":[11.67,-1.41],"f_stuff_6":[12.28,-2.44],"f_stuff_7":[12.49,-3.87],"f_stuff_8":[12.64,-5],"f_press2":[9.46,3.17],"f_label_1":[10.48,1.76],"f_label_2":[11.78,1.05],"f_label_3":[13.23,0.82],"f_label_4":[14.21,1.78],"f_label_5":[15.28,1.93],"f_label_6":[16.37,1.9],"f_label_7":[17.64,1.82],"f_label_8":[18.71,1.3],"f_label_9":[19.72,0.72],"f_label_10":[20.7,0.12],"f_label_11":[21.72,-0.41],"f_label_12":[22.76,-0.79],"f_gold_1":[10.81,3.84],"f_gold_2":[12.31,4.02],"f_gold_3":[13.79,3.73],"f_gold_4":[14.03,4.87],"f_gold_5":[14.36,5.93],"f_ot_1":[13.52,2.46],"f_ot_2":[14.63,2.81],"f_ot_3":[15.82,2.85],"f_ot_4":[16.38,3.94],"f_ot_5":[16.84,4.99],"f_brand_1":[14.55,0],"f_brand_2":[15.93,0.13],"f_brand_3":[16.88,1.07],"f_brand_4":[17.5,0.02],"f_brand_5":[18.26,-0.9],"f_brand_6":[19.15,-1.68],"f_brand_7":[20.15,-2.31],"f_brand_8":[21.2,-2.82],"f_brand_9":[22.26,-3.31],"f_brand_10":[23.31,-3.83],"f_brand_11":[24.34,-4.36],"f_brand_12":[25.34,-4.93],"f_brand_13":[26.32,-5.53],"f_brand_14":[27.24,-6.14],"f_press3":[15.32,3.66],"f_export_1":[16.86,2.77],"f_export_2":[18.22,3.06],"f_export_3":[19.55,3.19],"f_export_4":[20.6,2.58],"f_export_5":[21.69,2.05],"f_export_6":[22.8,1.67],"f_export_7":[23.95,1.43],"f_export_8":[25.11,1.32],"f_export_9":[26.25,1.55],"f_export_10":[27.1,2.35],"f_export_11":[27.83,3.53],"f_export_12":[29.11,2.89],"f_export_13":[30.31,2.71],"f_export_14":[31.5,2.63],"f_export_15":[32.68,2.57],"f_export_16":[33.85,2.54],"f_export_17":[35.02,2.54],"f_export_18":[36.18,2.55],"f_export_19":[37.33,2.56],"f_export_20":[38.47,2.54],"c_lure_1":[0.61,1.27],"c_lure_2":[1.36,2.44],"c_lure_3":[2.18,3.58],"c_lure_4":[1.41,4.27],"c_lure_5":[2.75,4.61],"c_lure_6":[3.5,5.98],"c_mint":[1.98,5.12],"c_shift_1":[3.39,3.54],"c_shift_2":[4.44,4.14],"c_shift_3":[5.15,5.13],"c_shift_4":[5.8,6.11],"c_shift_5":[5.98,7.27],"c_shift_6":[6.08,8.38],"c_shiny_1":[3.59,5.08],"c_shiny_2":[2.53,6.02],"c_shiny_3":[1.9,7.05],"c_shiny_4":[2.92,7.45],"c_shiny_5":[2.32,8.37],"c_butter":[1.18,6.2],"c_combo_1":[4.74,6.32],"c_combo_2":[4.67,7.55],"c_combo_3":[4.61,8.78],"c_combo_4":[3.62,8.31],"c_combo_5":[3.14,9.3],"c_combo_6":[3.36,10.66],"c_grape":[0.53,7.34],"c_horde_1":[3.98,9.83],"c_horde_2":[2.51,10.07],"c_horde_3":[1.45,9.45],"c_mama":[0.3,8.93],"c_rainbow":[-0.95,8.13],"c_rain_1":[0.64,10.17],"c_rain_2":[0.91,11.32],"c_rain_3":[0.97,12.47],"c_rain_4":[0.89,13.62],"c_rain_5":[0.82,14.73],"a_sentry":[6.76,4.9],"a_rate_1":[6.89,6.16],"a_rate_2":[7.53,7.24],"a_rate_3":[8.24,8.25],"a_rate_4":[7.76,9.3],"a_rate_5":[7.48,10.41],"a_rate_6":[7.17,11.48],"a_rate_7":[6.98,12.6],"a_rate_8":[6.83,13.7],"a_more_1":[7.86,5.73],"a_more_2":[8.76,6.59],"a_more_3":[9.58,7.55],"a_dmg_1":[9.35,8.79],"a_dmg_2":[10.09,9.87],"a_dmg_3":[11.03,10.81],"a_dmg_4":[11.84,11.49],"a_dmg_5":[11.89,10.17],"a_dmg_6":[13.32,10.09],"a_dmg_7":[14.5,10.17],"a_dmg_8":[15.62,10.51],"a_dmg_9":[16.68,11],"a_dmg_10":[17.57,11.76],"a_dmg_11":[18.28,12.68],"a_dmg_12":[18.81,13.71],"a_dmg_13":[19.41,14.7],"a_dmg_14":[20.11,15.61],"a_dmg_15":[20.89,16.44],"a_dmg_16":[21.7,17.21],"a_aim_1":[11.08,7.62],"a_aim_2":[12.06,8.3],"a_aim_3":[12.55,9.38],"a_auto_1":[12.55,10.79],"a_auto_2":[13.33,11.72],"a_auto_3":[14,12.69],"a_auto_4":[15.14,12.82],"a_auto_5":[16.14,13.31],"b_bubx_1":[-0.86,-6.68],"b_bubx_2":[-2.22,-6.34],"b_bubx_3":[-3.28,-5.91],"b_bubx_4":[-4.37,-6.22],"b_bubx_5":[-5.33,-6.82],"b_bubx_6":[-6.29,-7.38],"b_critd_1":[4.95,-5.21],"b_critd_2":[6.12,-5.26],"b_critd_3":[7.16,-5.8],"b_critd_4":[8.05,-6.55],"b_critd_5":[8.75,-7.47],"b_critd_6":[9.55,-8.29],"b_critd_7":[10.3,-9.15],"b_critd_8":[10.63,-10.22],"b_shotx_1":[-0.44,-8.24],"b_shotx_2":[-0.79,-9.36],"b_shotx_3":[-0.95,-10.49],"b_shotx_4":[-2.04,-10.68],"b_shotx_5":[-3.32,-10.23],"b_beamx_1":[2.38,-8.44],"b_beamx_2":[3.48,-8.4],"b_beamx_3":[3.9,-9.42],"b_beamx_4":[4.53,-10.33],"b_beamx_5":[3.91,-11.24],"b_beamx_6":[4.88,-11.76],"b_beamx_7":[4.23,-12.64],"b_beamx_8":[5.1,-13.31],"b_boss_1":[2.32,-14.4],"b_boss_2":[3.4,-13.83],"b_boss_3":[4.21,-14.51],"b_boss_4":[3.92,-15.76],"b_boss_5":[4.51,-16.79],"b_boss_6":[5.17,-17.73],"b_mega_1":[2.81,-18.88],"b_mega_2":[2.98,-20.03],"b_mega_3":[3.15,-21.17],"b_mega_4":[3.17,-22.31],"b_mega_5":[3.04,-23.45],"b_mega_6":[2.88,-24.58],"b_mega_7":[2.88,-25.71],"b_mega_8":[3.06,-26.81],"v_fan_1":[-3.6,-1.66],"v_fan_2":[-3.53,-2.81],"v_fan_3":[-4.18,-3.75],"v_fan_4":[-5.17,-4.34],"v_fan_5":[-6.15,-4.92],"v_fan_6":[-7.11,-5.53],"v_botspd_1":[-12.05,1.69],"v_botspd_2":[-12.99,2.45],"v_botspd_3":[-13.45,3.83],"v_botspd_4":[-13.72,4.95],"v_botspd_5":[-14.52,5.75],"v_botspd_6":[-15.46,6.37],"v_botr_1":[-10.87,2.13],"v_botr_2":[-10.74,3.61],"v_botr_3":[-10.76,4.77],"v_botr_4":[-11.1,5.85],"v_botr_5":[-11.55,6.88],"v_mega_1":[-15.87,-2.86],"v_mega_2":[-16.91,-3.4],"v_mega_3":[-18.07,-3.54],"v_mega_4":[-19.22,-3.64],"v_mega_5":[-20.37,-3.73],"v_mega_6":[-21.52,-3.79],"v_mega_7":[-22.66,-3.82],"v_mega_8":[-23.8,-3.83],"f_cool_1":[6.55,-2.41],"f_cool_2":[7.19,-3.37],"f_cool_3":[8.11,-4.07],"f_cool_4":[9.07,-4.72],"f_cool_5":[10.02,-5.36],"f_cool_6":[10.79,-6.16],"f_cool_7":[11.62,-6.95],"f_cool_8":[12.6,-7.48],"f_close_1":[9.81,4.3],"f_close_2":[10.37,5.26],"f_close_3":[11.16,6.04],"f_close_4":[10.37,6.88],"f_close_5":[10.31,8.25],"f_close_6":[11.16,8.95],"f_double_1":[13.4,-0.38],"f_double_2":[14.13,-1.3],"f_double_3":[15.16,-1.84],"f_double_4":[16.2,-2.32],"f_double_5":[17.06,-3.05],"f_mega_1":[20.71,3.68],"f_mega_2":[21.93,3.96],"f_mega_3":[23.17,3.98],"f_mega_4":[24.39,3.86],"f_mega_5":[25.61,3.71],"f_mega_6":[26.8,3.35],"f_mega_7":[28.08,2.68],"f_mega_8":[28.79,3.87],"c_crowd_1":[0.73,5.13],"c_crowd_2":[-0.45,5.29],"c_crowd_3":[-1.52,5.73],"c_crowd_4":[-2.55,6.26],"c_crowd_5":[-3.48,6.92],"c_crowd_6":[-4.44,7.53],"c_goldhr_1":[1.25,8.08],"c_goldhr_2":[0,8.2],"c_goldhr_3":[-0.31,9.69],"c_goldhr_4":[-0.84,10.76],"c_goldhr_5":[-1.4,11.77],"c_goldhr_6":[-1.64,12.88],"c_mama2_1":[-1.13,9.14],"c_mama2_2":[-2.26,9.46],"c_mama2_3":[-3.21,10.08],"a_crit_1":[10,11.42],"a_crit_2":[9.43,12.46],"a_crit_3":[9.29,13.61],"a_crit_4":[9.49,14.74],"a_crit_5":[9.92,15.8],"a_crit_6":[10.41,16.8],"a_auto2_1":[14.22,13.84],"a_auto2_2":[14.75,14.87],"a_auto2_3":[15.55,15.7],"a_auto2_4":[16.44,16.41],"a_auto2_5":[17.31,17.13],"a_mega_1":[10.91,12.04],"a_mega_2":[11.42,13.11],"a_mega_3":[11.88,14.17],"a_mega_4":[12.31,15.23],"a_mega_5":[12.82,16.27],"a_mega_6":[13.55,17.15],"a_mega_7":[14.41,17.9],"a_mega_8":[15.26,18.62],"p_core":[0,0],"p_mult_1":[0.14,-1.17],"p_mult_2":[0.27,-2.32],"p_mult_3":[0.4,-3.48],"p_mult_4":[1,-4.5],"p_mult_5":[0.11,-5.62],"p_mult_6":[-0.34,-6.68],"p_mult_7":[-0.53,-7.78],"p_mult_8":[-0.51,-8.91],"p_mult_9":[-0.36,-10.04],"p_mult_10":[-0.15,-11.13],"p_dmg_1":[-0.97,-0.65],"p_dmg_2":[-1.35,-1.74],"p_dmg_3":[-1.96,-2.73],"p_dmg_4":[-2.89,-3.46],"p_dmg_5":[-4.13,-2.73],"p_dmg_6":[-5.16,-2.21],"p_dmg_7":[-6.29,-2.35],"p_dmg_8":[-7.35,-2.75],"p_dmg_9":[-8.37,-3.26],"p_dmg_10":[-9.35,-3.82],"p_cash_1":[1.1,-0.4],"p_cash_2":[1.71,-1.39],"p_cash_3":[2.54,-2.22],"p_cash_4":[3.56,-2.83],"p_cash_5":[4.61,-3.22],"p_ticket_1":[0.03,-4.6],"p_ticket_2":[1.12,-5.52],"p_ticket_3":[1.72,-6.5],"p_ticket_4":[2.03,-7.6],"p_ticket_5":[2.11,-8.73],"p_ticket_6":[2.11,-9.84],"p_cheap_1":[-0.87,-3.36],"p_cheap_2":[-1.5,-4.35],"p_cheap_3":[-2.21,-5.26],"p_cheap_4":[-2.77,-6.25],"p_cheap_5":[-3.07,-7.34],"p_value_1":[1.62,-3.09],"p_value_2":[2.42,-3.95],"p_value_3":[3.25,-4.76],"p_value_4":[4.01,-5.61],"p_value_5":[4.82,-6.39],"p_staff_1":[3.64,-1.73],"p_staff_2":[4.64,-1.12],"p_staff_3":[5.77,-1.05],"p_staff_4":[6.87,-1.37],"p_staff_5":[7.93,-1.77],"p_keep":[2.76,-1.07],"p_crit_1":[-3.13,-2.51],"p_crit_2":[-3.88,-3.72],"p_crit_3":[-4.61,-4.61],"p_crit_4":[-5.68,-5],"p_crit_5":[-6.79,-5.2],"p_auto":[-2.44,-1.66],"p_shift_1":[-0.93,0.71],"p_shift_2":[-1.57,1.65],"p_shift_3":[-1.85,2.77],"p_shift_4":[-2.91,2.27],"p_shift_5":[-3.85,1.62],"p_hop_1":[0.72,0.9],"p_hop_2":[0.54,1.99],"p_hop_3":[0.41,3.13],"p_hop_4":[1.57,2.93],"p_hop_5":[2.68,2.65],"p_spawn_1":[-0.79,3.32],"p_spawn_2":[-1.18,4.42],"p_spawn_3":[-1.45,5.55],"p_spawn_4":[-1.05,6.58],"p_spawn_5":[0.36,6.69],"p_combo_1":[-2.83,3.39],"p_combo_2":[-3.55,4.27],"p_combo_3":[-3.54,5.42],"p_combo_4":[-4.68,5.53],"p_combo_5":[-5.79,5.34],"p_bots_1":[1.19,3.97],"p_bots_2":[1.77,4.95],"p_bots_3":[0.79,5.5],"p_gold_1":[-2.54,6.04],"p_gold_2":[-2.85,7.18],"p_gold_3":[-2.99,8.36],"p_gold_4":[-4.13,8.12],"p_gold_5":[-5.24,7.93],"p_shiny_1":[-0.31,5.91],"p_shiny_2":[-0.39,7.35],"p_shiny_3":[-0.63,8.45],"p_shiny_4":[-1.04,9.44],"p_shiny_5":[-0.2,10.08],"p_slot_1":[0.39,9.16],"p_slot_2":[0.82,10.32],"p_slot_3":[-0.13,11.16],"p_slot_4":[0.47,12.14],"p_slot_5":[1.45,12.71],"p_sentry_1":[-3.33,9.49],"p_sentry_2":[-2.8,10.54],"p_boss_1":[-1.87,8.76],"p_boss_2":[-1.96,10.01],"p_boss_3":[-2.27,11.39],"p_exit":[-1.37,10.88]};
 //@ECON-START
 const fmtU=['K','M','B','T','Qa','Qi','Sx','Sp','Oc','No','Dc','Ud','Dd'];
 function fmt(n){if(!isFinite(n))return'∞';if(n<10)return String(Math.round(n*10)/10);if(n<1000)return String(Math.floor(n));let i=-1;while(n>=1000&&i<fmtU.length-1){n/=1000;i++}return(n<10?n.toFixed(2):n<100?n.toFixed(1):Math.floor(n))+fmtU[i]}
@@ -184,9 +184,9 @@ const ROM=k=>['','I','II','III','IV','V','VI','VII','VIII','IX','X','XI','XII','
 // id, branch, x, y, parent lines, count, first cost, cost growth per upgrade, icon, name, description, line total(level)
 const N=[
 ['core','core',0,0,[],1,0,1,'🏭','Clock In','Grandma Pip\'s little cannery. Everything grows from here.',()=>'Open for business'],
-['b_dmg','bl',0,-1,['core'],12,15,4.33,'💥','Sharper Pops','Every shot hits harder.',l=>`+${50*l}% damage`],
-['b_rate','bl',-1,-1.9,['b_dmg'],8,25,4.61,'⚡','Trigger Happy','A faster trigger finger.',l=>`+${28*l}% fire rate`],
-['b_crit','bl',1,-1.9,['b_dmg'],6,40,4.6,'🍀','Lucky Pop','Chance for a crit that deals triple damage or more.',l=>`${10*l}% crit chance`],
+['b_dmg','bl',0,-1,['core'],20,15,2.6,'💥','Sharper Pops','Every shot hits harder.',l=>`+${50*l}% damage`],
+['b_rate','bl',-1,-1.9,['b_dmg'],8,25,2.9,'⚡','Trigger Happy','A faster trigger finger.',l=>`+${28*l}% fire rate`],
+['b_crit','bl',1,-1.9,['b_dmg'],6,40,3.2,'🍀','Lucky Pop','Chance for a crit that deals triple damage or more.',l=>`${10*l}% crit chance`],
 ['w_bubble','bl',0,-2.2,['b_dmg'],1,120,1,'🫧','Bubble Blaster','Rapid-fire bubbles. Low damage, huge volume.',un],
 ['b_pierce','bl',-1.2,-3,['b_rate'],5,300,4.9,'📌','Pierce','Shots punch through critters.',l=>`Passes through ${l} extra`],
 ['b_splash','bl',1.2,-3,['b_crit'],5,450,4.6,'🎉','Confetti Burst','Popped critters explode and hurt their neighbors.',l=>l?`Blast level ${l}`:'No blast'],
@@ -194,33 +194,33 @@ const N=[
 ['b_size','bl',-1.2,-4.1,['b_pierce'],5,900,3.7,'🔴','Chonky Ammo','Bigger bullets, easier hits.',l=>`+${30*l}% bullet size`],
 ['b_chain','bl',1.2,-4.1,['b_splash'],5,1800,4,'🧨','Chain Reaction','Bigger, meaner confetti blasts.',l=>`+${40*l}% blast size & damage`],
 ['w_beam','bl',0,-4.5,['w_shot'],1,4500,1,'🌈','Rainbow Beam','A continuous beam that melts everything in a line.',un],
-['b_over','bl',0,-5.6,['w_beam'],16,3000,7.68,'🔋','Overcharge','Raw power for every weapon.',l=>`+${75*l}% weapon power`],
+['b_over','bl',0,-5.6,['w_beam'],24,3000,7.68,'🔋','Overcharge','Raw power for every weapon.',l=>`+${75*l}% weapon power`],
 ['b_multi','bl',-1.2,-5.3,['b_size'],3,2.5e6,22,'🔱','Double Barrel','Every trigger pull fires extra shots.',l=>`+${l} extra shot${l==1?'':'s'}`],
 ['b_syrup','bl',1.2,-5.3,['b_chain'],5,1.2e6,5.8,'🍯','Sticky Syrup','Hits slow critters down so they hang around longer.',l=>`-${10*l}% critter speed`],
 ['b_nova','bl',0,-6.8,['b_over','b_multi','b_syrup'],5,8e7,27,'☄️','Candy Nova','Every 25th pop sets off a nova that hits every critter on screen.',l=>l?`Nova deals ${6*l}x damage`:'No nova'],
-['v_str','va',-1,0,['core'],6,20,4.6,'🌀','Suction Motor','Stronger pull on loose fluff.',l=>`+${42*l}% suction`],
-['v_rad','va',-2,-0.6,['v_str'],5,35,5.2,'📏','Wide Nozzle','The vacuum reaches further across the field.',l=>`+${19*l}% reach`],
-['v_hop','va',-2,0.6,['v_str'],8,30,4.96,'🫙','Bigger Hopper','Hold more fluff before it jams.',l=>`Holds ${40+47*l} fluff`],
+['v_str','va',-1,0,['core'],10,20,2.7,'🌀','Suction Motor','Stronger pull on loose fluff.',l=>`+${42*l}% suction`],
+['v_rad','va',-2,-0.6,['v_str'],8,35,3,'📏','Wide Nozzle','The vacuum reaches further across the field.',l=>`+${19*l}% reach`],
+['v_hop','va',-2,0.6,['v_str'],12,30,2.7,'🫙','Bigger Hopper','Hold more fluff before it jams.',l=>`Holds ${40+47*l} fluff`],
 ['v_twin','va',-3,-1.2,['v_rad'],2,250,10,'⚙️','Twin Motor','The vacuum keeps running while you shoot.',l=>`${[0,45,100][l]}% suction while firing`],
 ['v_mag','va',-3,0,['v_rad','v_hop'],5,400,4,'🧲','Fluff Magnet','Fluff drifts to the nozzle on its own (not after closing).',l=>l?`Drift level ${l}`:'No drift'],
 ['v_bot','va',-3,1.2,['v_hop'],6,700,4.6,'🤖','Vac-Bot','Little robots scoot around slurping fluff during the shift.',l=>`${l} bot${l==1?'':'s'}`],
 ['v_time','va',-4,-0.6,['v_twin','v_mag'],5,600,3.7,'⏳','Fluff Fixative','Dropped fluff lasts longer before it fades.',l=>`Fluff lasts ${12+5*l}s`],
 ['v_storm','va',-4,0.6,['v_mag','v_bot'],1,5000,1,'🌪️','Cyclone Nozzle','Pulls from the whole field, ridiculously fast.',un],
-['v_comp','va',-5,0,['v_time','v_storm'],12,2e5,7.62,'🗜️','Fluff Compression','Squeeze more value out of every puff.',l=>`+${25*l}% fluff value`],
-['f_press','fa',1,0,['core'],10,18,4.84,'🔨','Hydraulics','Presses stamp cans faster.',l=>`+${50*l}% press speed`],
-['f_val','fa',2,-0.6,['f_press'],14,25,4.37,'🥫','Premium Cans','Every can sells for more.',l=>`$${fmt(1+l)} base can`],
+['v_comp','va',-5,0,['v_time','v_storm'],18,2e5,7.62,'🗜️','Fluff Compression','Squeeze more value out of every puff.',l=>`+${25*l}% fluff value`],
+['f_press','fa',1,0,['core'],16,18,2.5,'🔨','Hydraulics','Presses stamp cans faster.',l=>`+${50*l}% press speed`],
+['f_val','fa',2,-0.6,['f_press'],20,25,2.4,'🥫','Premium Cans','Every can sells for more.',l=>`$${fmt(1+l)} base can`],
 ['f_belt','fa',2,0.6,['f_press'],5,60,3.7,'➡️','Turbo Belt','Cans zip to the truck faster.',l=>`+${40*l}% belt speed`],
 ['f_stuff','fa',3,-1.2,['f_val'],8,200,4.3,'🧸','Double Stuffing','More fluff per popped critter.',l=>`${2+l} fluff per pop`],
 ['f_press2','fa',3,0.6,['f_belt'],1,900,1,'🏗️','Second Press','Two presses, double the throughput.',un],
-['f_label','fa',4,-0.6,['f_stuff','f_press2'],8,700,6.89,'🏷️','Fancy Labels','Shelf appeal raises can value.',l=>`+${47*l}% can value`],
+['f_label','fa',4,-0.6,['f_stuff','f_press2'],12,700,6.89,'🏷️','Fancy Labels','Shelf appeal raises can value.',l=>`+${47*l}% can value`],
 ['f_gold','fa',4,0.9,['f_press2'],5,1500,9.6,'✨','Golden Cans','Some cans come out solid gold.',l=>`${6*l}% chance of a 10x can`],
 ['f_ot','fa',5,0.15,['f_label','f_gold'],5,3000,9.6,'💼','Overtime Bonus','Management pays a bonus at shift end.',l=>`+${20*l}% shift earnings`],
-['f_brand','fa',5,-1.3,['f_label'],10,2e6,11.56,'📺','Mascot Deal','A celebrity plush mascot moves product.',l=>`x${(1+0.8*l).toFixed(1)} can value`],
+['f_brand','fa',5,-1.3,['f_label'],14,2e6,11.56,'📺','Mascot Deal','A celebrity plush mascot moves product.',l=>`x${(1+0.8*l).toFixed(1)} can value`],
 ['f_press3','fa',5,1.5,['f_gold'],1,1.5e6,1,'🏭','Third Press','A third press for absurd throughput.',un],
-['f_export','fa',6.1,0.15,['f_ot','f_brand','f_press3'],14,5e8,10.16,'🚢','Export License','Ship cans overseas at premium prices.',l=>`x${(1+1.07*l).toFixed(1)} can value`],
-['c_lure','cr',0,1,['core'],6,20,4.6,'🍓','Puff Lure','More critters wander in.',l=>`+${33*l}% spawn rate`],
+['f_export','fa',6.1,0.15,['f_ot','f_brand','f_press3'],20,5e8,10.16,'🚢','Export License','Ship cans overseas at premium prices.',l=>`x${(1+1.07*l).toFixed(1)} can value`],
+['c_lure','cr',0,1,['core'],6,20,2.8,'🍓','Puff Lure','More critters wander in.',l=>`+${33*l}% spawn rate`],
 ['c_mint','cr',-1,1.9,['c_lure'],1,90,1,'🌿','Mint Hoppers','Speedy long-eared critters worth 2x.',un],
-['c_shift','cr',1,1.9,['c_lure'],6,45,5.56,'⏰','Longer Shifts','More time on the clock.',l=>`${40+8*l}s shifts`],
+['c_shift','cr',1,1.9,['c_lure'],6,45,3.2,'⏰','Longer Shifts','More time on the clock.',l=>`${40+8*l}s shifts`],
 ['c_shiny','cr',0,2.8,['c_mint','c_shift'],5,150,9.6,'🌟','Shiny Sense','Rare golden critters, worth 15x, show up more.',l=>`${(1+1.2*l).toFixed(1)}% shiny chance`],
 ['c_butter','cr',-1,3.4,['c_mint'],1,450,1,'🧈','Butter Buns','Chunky and tough, worth 5x.',un],
 ['c_combo','cr',1,3.4,['c_shift'],6,300,6.6,'🔥','Combo Juice','Fast pop streaks make richer fluff.',l=>`+${5*l}% value per combo step`],
@@ -232,9 +232,30 @@ const N=[
 ['a_sentry','au',2.2,1.7,['f_belt','c_shift'],1,350,1,'🐻','Gummy Sentry','A gummy bear turret on the roof. Fires on its own.',un],
 ['a_rate','au',2.2,2.9,['a_sentry'],8,500,5.57,'🍭','Sugar Rush','Sentries fire faster.',l=>`+${47*l}% sentry fire rate`],
 ['a_more','au',3.3,2.2,['a_sentry'],3,1200,5.5,'➕','More Sentries','Hire more gummy bears.',l=>`${1+l} sentries`],
-['a_dmg','au',3.3,3.4,['a_rate','a_more'],12,900,5.47,'🦷','Jawbreaker Rounds','Sentry shots hit harder.',l=>`+${73*l}% sentry damage`],
+['a_dmg','au',3.3,3.4,['a_rate','a_more'],16,900,5.47,'🦷','Jawbreaker Rounds','Sentry shots hit harder.',l=>`+${73*l}% sentry damage`],
 ['a_aim','au',4.4,2.6,['a_more'],3,1500,4.6,'🎯','Homing Chip','Your shots curve toward critters.',l=>l?`Homing level ${l}`:'No homing'],
 ['a_auto','au',4.4,3.9,['a_dmg','a_aim'],5,2e5,5.8,'🛞','Autopilot','Your blaster fires on its own while you vacuum.',l=>l?`${20*l}% fire rate on autopilot`:'Off'],
+['b_bubx','bl',-2.2,-2.4,['w_bubble'],6,800,5.5,'🔵','Big Bubbles','Fatter bubbles that pop harder.',l=>`+${35*l}% Bubble Blaster damage`],
+['b_critd','bl',2.2,-2.4,['b_crit'],8,2000,5,'🌶️','Hot Sauce','Crits get extra spicy.',l=>`Crits +${50*l}% stronger`],
+['b_shotx','bl',-0.8,-3.9,['w_shot'],5,5000,6,'🍡','Extra Sprinkles','More sprinkles per shotgun blast.',l=>`+${l} shotgun pellet${l==1?'':'s'}`],
+['b_beamx','bl',0.9,-4.9,['w_beam'],8,4e4,6,'🔮','Prism Focus','A tighter, hotter rainbow.',l=>`+${40*l}% Rainbow Beam damage`],
+['b_boss','bl',2.2,-6.2,['b_over'],6,1e7,8,'🥊','Boss Buster','Extra damage against Mama Puff.',l=>`+${100*l}% damage to bosses`],
+['b_mega','bl',0,-8.2,['b_nova'],8,1e13,40,'💫','Plush Annihilator','Late-game firepower. Doubles all damage each time.',l=>`x${fmt(Math.pow(2,l))} damage`],
+['v_fan','va',-2,-1.5,['v_str'],6,120,2.8,'🌬️','Turbo Fans','Fluff rushes to the nozzle faster.',l=>`+${25*l}% fluff speed`],
+['v_botspd','va',-3.6,2.2,['v_bot'],6,3000,5,'🛼','Bot Overclock','Vac-Bots zoom around faster.',l=>`+${30*l}% bot speed`],
+['v_botr','va',-2.4,2.2,['v_bot'],5,5000,5.5,'🥄','Bot Scoops','Vac-Bots grab fluff from further away.',l=>`+${30*l}% bot pickup range`],
+['v_mega','va',-7,0,['v_comp'],8,5e12,40,'🕳️','Black Hole Nozzle','Crushes fluff into something far more valuable.',l=>`x${fmt(Math.pow(1.6,l))} fluff value`],
+['f_cool','fa',3,-2.2,['f_val'],8,400,2.9,'🧊','Coolant Lines','Presses run cooler, so they run faster.',l=>`+${25*l}% press speed`],
+['f_close','fa',3.6,1.8,['f_press2'],6,2500,5,'🌙','Night Shift','The presses keep going longer after the whistle.',l=>`+${l}s closing countdown`],
+['f_double','fa',4.6,-1.9,['f_label'],5,2e4,7,'🖨️','Double Stamp','Sometimes a press stamps two cans at once.',l=>`${8*l}% chance of a bonus can`],
+['f_mega','fa',8,0.15,['f_export'],8,1e14,40,'🪐','Galactic Exports','Cans ship to other planets. Doubles value each time.',l=>`x${fmt(Math.pow(2,l))} can value`],
+['c_crowd','cr',-2,2.6,['c_mint'],6,500,5,'🐣','Crowded Fields','More critters on the field at once.',l=>`+${4*l} critters max, +${10*l}% spawns`],
+['c_goldhr','cr',0,3.9,['c_shiny'],6,5e4,6,'🌅','Golden Hour','Shiny critters are worth even more.',l=>`Shinies worth +${50*l}%`],
+['c_mama2','cr',0,7.8,['c_mama'],3,5e8,20,'👯','Mama\'s Sisters','More Mama Puffs visit each shift.',l=>`${1+l} Mama Puffs per shift`],
+['a_crit','au',3.3,4.6,['a_dmg'],6,1e4,6,'🍋','Sour Shots','Sentry shots can crit for triple damage.',l=>`${8*l}% sentry crit chance`],
+['a_auto2','au',5.4,4.6,['a_auto'],5,5e7,8,'🛰️','Autopilot Pro','Autopilot fires faster.',l=>`+${16*l}% autopilot fire rate`],
+['a_mega','au',4.4,5.6,['a_dmg'],8,1e12,35,'🪖','Gummy Army','Elite gummy training. Doubles sentry damage each time.',l=>`x${fmt(Math.pow(2,l))} sentry damage`],
+
 ];
 // Boardroom (permanent, bought with Golden Tickets)
 const PN=[
@@ -271,29 +292,32 @@ function buildLines(rows,pres){
 buildLines(N,false);buildLines(PN,true);
 let LV={};
 const isOwned=n=>!!(n.pres?S.pk[n.id]:S.sk[n.id]);
-function recount(){LV={};for(const n of NL)if(S.sk[n.id])LV[n.line.id]=(LV[n.line.id]||0)+1;for(const n of PNL)if(S.pk[n.id])LV[n.line.id]=(LV[n.line.id]||0)+1}
+let OWNED=0;const INF=1.05;
+function recount(){LV={};OWNED=0;for(const n of NL)if(S.sk[n.id]&&n.id!=='core')OWNED++;for(const n of NL)if(S.sk[n.id])LV[n.line.id]=(LV[n.line.id]||0)+1;for(const n of PNL)if(S.pk[n.id])LV[n.line.id]=(LV[n.line.id]||0)+1}
 const lv=id=>LV[id]||0;
 const pl=id=>LV[id]||0;
-const costOf=n=>n.pres?n.cost:Math.ceil(n.cost*(1-0.08*pl('p_cheap')));
+// every R&D upgrade you own raises all R&D prices a little (resets when you sell)
+const listPrice=n=>n.cost*Math.pow(INF,OWNED);
+const costOf=n=>n.pres?n.cost:Math.ceil(listPrice(n)*(1-0.08*pl('p_cheap')));
 const exitReady=()=>PNL.every(n=>n.id==='p_exit'||isOwned(n));
 const avail=n=>n.id==='core'||n.id==='p_core'||n.par.some(p=>isOwned(NODES[p]));
 const hintN=n=>n.par.some(p=>avail(NODES[p]));
 const vis=n=>isOwned(n)||avail(n)||hintN(n);
-const TK_A=0.2,TK_K=0.13;
+const TK_A=0.2,TK_K=0.075;
 // Golden Tickets paid for buying an R&D upgrade (from its list price), fractions bank up
-const buyTickets=n=>n.pres?0:Math.pow(n.cost,TK_A)*TK_K*(1+0.625*pl('p_ticket'));
-const CLOSE_T=8;
+const buyTickets=n=>n.pres?0:Math.pow(listPrice(n),TK_A)*TK_K*(1+0.625*pl('p_ticket'));
+const CLOSE_T=8,PRESS_T=1.25,VAC_F=380;
 let ST={};
 function calc(){
  recount();const l=lv,p=pl;
- ST={dmg:(1+0.5*l('b_dmg'))*(1+0.75*l('b_over'))*Math.pow(2.11,p('p_dmg')),rate:1+0.28*l('b_rate'),crit:0.1*l('b_crit'),critX:3+p('p_crit'),pierce:l('b_pierce'),
+ ST={dmg:(1+0.5*l('b_dmg'))*(1+0.75*l('b_over'))*Math.pow(2.11,p('p_dmg'))*Math.pow(2,l('b_mega')),rate:1+0.28*l('b_rate'),crit:0.1*l('b_crit'),critX:3+p('p_crit')+0.5*l('b_critd'),bub:1+0.35*l('b_bubx'),shotx:l('b_shotx'),beamx:1+0.4*l('b_beamx'),boss:1+l('b_boss'),pierce:l('b_pierce'),
  splash:l('b_splash'),chain:l('b_chain'),bsize:1+0.3*l('b_size'),multi:l('b_multi'),syrup:0.1*l('b_syrup'),nova:2*l('b_nova'),
- pull:1+0.42*l('v_str'),reach:0.85+0.19*l('v_rad'),cap:40+47*l('v_hop')+60*p('p_hop'),twin:[0,0.45,1][l('v_twin')],mag:l('v_mag'),bots:l('v_bot')+p('p_bots'),flife:12+5*l('v_time'),storm:l('v_storm'),comp:1+0.25*l('v_comp'),
- press:1+0.5*l('f_press'),canV:1+l('f_val')+2*p('p_value'),belt:1+0.4*l('f_belt'),stuff:2+l('f_stuff'),presses:1+l('f_press2')+l('f_press3'),
- label:(1+0.47*l('f_label'))*(1+0.8*l('f_brand'))*(1+1.07*l('f_export')),gold:0.06*l('f_gold')+0.02*p('p_gold'),ot:0.2*l('f_ot'),pmult:Math.pow(2.11,p('p_mult')),
- spawn:(1+0.33*l('c_lure'))*(1+0.15*p('p_spawn')),shift:40+8*l('c_shift')+6*p('p_shift'),mint:l('c_mint'),butter:l('c_butter'),grape:l('c_grape'),mama:l('c_mama')||p('p_boss')?1:0,bossFl:1+0.5*p('p_boss'),
+ pull:1+0.42*l('v_str'),reach:0.55+0.16*l('v_rad'),fan:1+0.25*l('v_fan'),botspd:1+0.3*l('v_botspd'),botr:1+0.3*l('v_botr'),cap:40+47*l('v_hop')+60*p('p_hop'),twin:[0,0.45,1][l('v_twin')],mag:l('v_mag'),bots:l('v_bot')+p('p_bots'),flife:12+5*l('v_time'),storm:l('v_storm'),comp:(1+0.25*l('v_comp'))*Math.pow(1.6,l('v_mega')),
+ press:(1+0.5*l('f_press'))*(1+0.25*l('f_cool')),closeT:CLOSE_T+l('f_close'),dbl:0.08*l('f_double'),canV:1+l('f_val')+2*p('p_value'),belt:1+0.4*l('f_belt'),stuff:2+l('f_stuff'),presses:1+l('f_press2')+l('f_press3'),
+ label:(1+0.47*l('f_label'))*(1+0.8*l('f_brand'))*(1+1.07*l('f_export'))*Math.pow(2,l('f_mega')),gold:0.06*l('f_gold')+0.02*p('p_gold'),ot:0.2*l('f_ot'),pmult:Math.pow(2.11,p('p_mult')),
+ spawn:(1+0.33*l('c_lure'))*(1+0.15*p('p_spawn'))*(1+0.1*l('c_crowd')),crowd:4*l('c_crowd'),goldhr:1+0.5*l('c_goldhr'),mamas:1+l('c_mama2'),shift:40+8*l('c_shift')+6*p('p_shift'),mint:l('c_mint'),butter:l('c_butter'),grape:l('c_grape'),mama:l('c_mama')||p('p_boss')?1:0,bossFl:1+0.5*p('p_boss'),
  shiny:0.01+0.012*l('c_shiny')+0.005*p('p_shiny'),combo:0.05*l('c_combo'),comboWin:1.5+0.3*p('p_combo'),horde:l('c_horde'),rainbow:l('c_rainbow'),rain:l('c_rain'),
- sentries:(l('a_sentry')?1+l('a_more'):0)+p('p_sentry'),srate:1+0.47*l('a_rate'),sdmg:1+0.73*l('a_dmg'),aim:l('a_aim'),auto:Math.max(0.2*l('a_auto'),p('p_auto')?0.3:0),
+ sentries:(l('a_sentry')?1+l('a_more'):0)+p('p_sentry'),srate:1+0.47*l('a_rate'),sdmg:(1+0.73*l('a_dmg'))*Math.pow(2,l('a_mega')),scrit:0.08*l('a_crit'),aim:l('a_aim'),auto:Math.max(0.2*l('a_auto'),p('p_auto')?0.3:0)*(1+0.16*l('a_auto2')),
  slot:1+0.02*p('p_slot')};
  ST.sentries=Math.min(4,ST.sentries);ST.bots=Math.min(8,ST.bots);
 }
@@ -311,8 +335,11 @@ const CT={
  shiny:{hp:3,spd:1.5,val:15,col:'#fff0a0',dk:'#f0b41a',r:22,ear:'bear',shiny:1},
  rainbow:{hp:6,spd:1.7,val:50,col:'#ffffff',dk:'#c9a7ff',r:24,ear:'bunny',rainbow:1},
  mama:{hp:150,spd:0.32,val:4,col:'#ffa3d2',dk:'#e0559b',r:72,ear:'bear',boss:1,fl:34}};
-const hpMul=d=>Math.pow(1.13,d-1);
-const valMul=d=>Math.pow(1.08,d-1);
+const HPA=1.05,HPB=1.0012;
+// critters toughen slowly at first, then faster and faster
+const hpMul=d=>Math.pow(HPA,d-1)*Math.pow(HPB,(d-1)*(d-1));
+const VALG=1.06;
+const valMul=d=>Math.pow(VALG,d-1);
 
 //@ECON-END
 const owned=k=>!WEAP[k].need||lv(WEAP[k].need)>0;
@@ -374,6 +401,7 @@ const SFX={
  shiny(){for(let i=0;i<6;i++)tone({f:1400+i*260,t:.14,v:.045,d:i*.045})},
  full(){if(!thr('full',800))return;tone({w:'square',f:220,t:.09,v:.05,lp:1200});tone({w:'square',f:220,t:.09,v:.05,d:.13,lp:1200})},
  boss(){tone({w:'sawtooth',f:95,f2:42,t:1,v:.22,lp:500});noise({ft:'lowpass',f:320,t:1,v:.2})},
+ land(){if(!thr('land',90))return;tone({f:rnd(180,240),f2:110,t:.08,v:.06})},
  stomp(){if(!thr('st',150))return;tone({f:110,f2:45,t:.3,v:.35});noise({ft:'lowpass',f:250,t:.25,v:.25})},
  doors(){noise({f:380,q:.5,t:.35,v:.1})},
  crit(){tone({w:'square',f:1600,f2:2600,t:.06,v:.035,lp:5000})}};
@@ -473,7 +501,7 @@ function buildBG(){
 let mode='title',paused=false,freeze=0,shake=0,flashA=0,tAll=0;
 let critters=[],bullets=[],fluffs=[],cans=[],decals=[],expl=[],queue=[],presses=[],sentries=[],bots=[],air=[];
 const P=[],TP=[];
-let shiftT=0,shiftLen=40,spawnAcc=0,stampT=0,mamaDone=true,outroT=0;
+let shiftT=0,shiftLen=40,spawnAcc=0,stampT=0,mamaDone=true,mamaLeft=0,outroT=0;
 let shiftEarn=0,shiftPops=0,shiftCans=0,maxCombo=0,combo=0,comboT=0,comboPulse=0,truckLoad=0,truckB=0,escaped=0,lost=0;
 let rainT=0,closeLost=0,closeHop=0,autoCD=0,fireCD=0,beamOn=false,fluffChain=0,fluffChainT=0,gulp=0,fullBlink=0,hintT=0;
 let dispMoney=S.money,beltOff=0;
@@ -524,7 +552,7 @@ function updCritters(dt){
  }}
 function critBody(c){const R=c.t.r*1.18*U*pscale(c.y)*c.sp;return{x:c.x,y:c.y-c.z-R*0.9,r:R}}
 function damage(c,d,dirx,crit,src){
- if(c.hp<=0)return;c.hp-=d;c.flash=0.07;c.hurt=0.25;c.sqv-=c.t.boss?2:4.5;
+ if(c.hp<=0)return;if(c.t.boss)d*=ST.boss;c.hp-=d;c.flash=0.07;c.hurt=0.25;c.sqv-=c.t.boss?2:4.5;
  if(dirx&&!c.t.boss)c.x+=dirx*3*U;if(ST.syrup){if(!(c.slow>0)&&Math.random()<.5)part({k:'c',x:c.x,y:c.y-c.z-5,vx:rnd(-20,20),vy:40,g:200,r:3*U,col:'#ffb42a',life:.5,shrink:1});c.slow=2}
  if(src!=='beam'){SFX.hit();const b=critBody(c);for(let k=0;k<(crit?7:3);k++)part({k:'star',x:b.x+rnd(-6,6),y:b.y+rnd(-6,6),vx:rnd(-160,160),vy:rnd(-160,60),r:rnd(3,6)*U,col:crit?'#ffe14d':'#fff',life:.3,drag:.02});}
  if(crit){SFX.crit();const b=critBody(c);part({k:'text',x:b.x,y:b.y-b.r,vx:0,vy:-60,s:16*U,str:'CRIT!',col:'#ffe14d',life:.6})}
@@ -547,7 +575,7 @@ function popC(c){
  part({k:'ring',x:b.x,y:b.y,r0:R*0.3,r1:R*1.7,lw:10*U,col:t.col,life:.22});
  part({k:'text',x:b.x,y:b.y-R*0.6,vx:rnd(-20,20),vy:-90,s:(t.boss?44:combo>=10?26:20)*U,str:t.boss?'KA-POMF!!':t.rainbow?'RAINBOW!':t.shiny?'SHINY!':pick(POPW),col:t.shiny?'#ffe14d':combo>=10?`hsl(${combo*25%360},100%,70%)`:'#fff',life:.7});
  const bl=[];for(let k=0;k<7;k++)bl.push([rnd(-1,1),rnd(-.4,.4),rnd(.3,.7)]);decals.push({x:c.x,y:c.y,R:R*(t.boss?1.6:1.2),col:t.col,bl,t:0,life:9});if(decals.length>40)decals.shift();
- const cm=1+Math.min(ST.combo*combo,1.8);const v=t.val*valMul(S.day)*cm*ST.comp;
+ const cm=1+Math.min(ST.combo*combo,1.8);const v=t.val*valMul(S.day)*cm*ST.comp*(t.shiny?ST.goldhr:1);
  const nf=t.boss?Math.round((t.fl+ST.stuff*6)*ST.bossFl):ST.stuff;
  S.novaN=(S.novaN||0)+1;if(ST.nova&&S.novaN%25===0)setTimeout(nova,60);
  for(let k=0;k<nf;k++){const a=rnd(0,TAU),s=rnd(40,170)*U*(t.boss?2:1);fluffs.push({x:c.x,y:c.y,z:Math.max(4,c.z+R*0.8),vx:Math.cos(a)*s,vy:Math.sin(a)*s*0.55,vz:rnd(180,360),v,col:t.col,dk:t.dk,sh:!!t.shiny,life:ST.flife,t:0,r:rnd(5,7)*U*(t.shiny?1.15:1),wob:rnd(0,TAU)})}
@@ -560,10 +588,10 @@ function popC(c){
 function muzzle(){const l=34*U;return{x:L.can.x+Math.cos(cannon.ang)*l,y:L.can.y+Math.sin(cannon.ang)*l}}
 function shoot(){
  const w=WEAP[S.weapon];const m=muzzle();
- const n=w.pel;for(let e=0;e<=ST.multi;e++)for(let k=0;k<n;k++){
+ const n=w.pel+(S.weapon==='shot'?ST.shotx:0);for(let e=0;e<=ST.multi;e++)for(let k=0;k<n;k++){
   const a=(ST.multi?(e-ST.multi/2)*0.09:0)+cannon.ang+(n>1?lerp(-w.spr,w.spr,k/(n-1))+rnd(-.05,.05):rnd(-w.spr,w.spr));
   const crit=Math.random()<ST.crit;const sp=w.spd*U*(n>1?rnd(.85,1.1):1);
-  bullets.push({x:m.x,y:m.y,vx:Math.cos(a)*sp,vy:Math.sin(a)*sp,dmg:w.dmg*ST.dmg*(crit?ST.critX:1),crit,r:w.r*U*ST.bsize,pierce:ST.pierce,life:w.range||2,t:0,hit:[],kind:S.weapon,col:S.weapon==='shot'?pick(CONF):w.col,rot:rnd(0,TAU)})}
+  bullets.push({x:m.x,y:m.y,vx:Math.cos(a)*sp,vy:Math.sin(a)*sp,dmg:w.dmg*ST.dmg*(crit?ST.critX:1)*(S.weapon==='bubble'?ST.bub:1),crit,r:w.r*U*ST.bsize,pierce:ST.pierce,life:w.range||2,t:0,hit:[],kind:S.weapon,col:S.weapon==='shot'?pick(CONF):w.col,rot:rnd(0,TAU)})}
  cannon.rec=1;SFX.shoot(S.weapon);if(S.weapon==='shot')shake+=2.5;
  part({k:'star',x:m.x,y:m.y,vx:0,vy:0,r:(S.weapon==='shot'?22:14)*U,col:'#fff6a8',life:.07});
  for(let k=0;k<2;k++)part({k:'c',x:m.x,y:m.y,vx:Math.cos(cannon.ang)*rnd(40,120)+rnd(-40,40),vy:Math.sin(cannon.ang)*rnd(40,120),r:rnd(3,5)*U,col:'rgba(255,255,255,.8)',life:.25,shrink:1,drag:.05});
@@ -587,7 +615,7 @@ function updBullets(dt){
 }
 let beamHitT=0;
 function updBeam(dt){
- const m=muzzle(),dx=Math.cos(cannon.ang),dy=Math.sin(cannon.ang),wid=12*U*ST.bsize,dps=WEAP.beam.dps*ST.dmg;
+ const m=muzzle(),dx=Math.cos(cannon.ang),dy=Math.sin(cannon.ang),wid=12*U*ST.bsize,dps=WEAP.beam.dps*ST.dmg*ST.beamx;
  beamHitT-=dt;const fx=beamHitT<=0;if(fx)beamHitT=0.07;
  for(const c of critters.slice()){const b=critBody(c);const px=b.x-m.x,py=b.y-m.y,tt=px*dx+py*dy;if(tt<0)continue;const perp=Math.abs(px*dy-py*dx);if(perp<b.r+wid){
   if(fx){c.flash=0.05;c.sqv-=2;SFX.hit();part({k:'star',x:b.x-dx*b.r,y:b.y-dy*b.r,vx:rnd(-140,140),vy:rnd(-140,40),r:rnd(3,6)*U,col:pick(CONF),life:.3})}
@@ -600,16 +628,16 @@ function updSentries(dt){
  sentries.forEach((s,i)=>{s.x=W*SSL[i];s.y=L.ft-4;s.rec=Math.max(0,s.rec-dt*6);s.cool-=dt;
   const tg=nearest(s.x,s.y-30,2000);if(tg){const b=critBody(tg);const a=Math.atan2(b.y-(s.y-30*U),b.x-s.x);s.ang+=(a-s.ang)*Math.min(1,dt*12);
    if(s.cool<=0&&mode==='play'){s.cool=1/(1.3*ST.srate);s.rec=1;const sp=700*U,ox=s.x+Math.cos(s.ang)*20*U,oy=s.y-30*U+Math.sin(s.ang)*20*U;
-    bullets.push({x:ox,y:oy,vx:Math.cos(s.ang)*sp,vy:Math.sin(s.ang)*sp,dmg:0.55*ST.sdmg*ST.dmg,r:5*U,pierce:0,life:2,t:0,hit:[],kind:'gummy',sentry:1,home:1,col:pick(['#ff4d6d','#4dff88','#ffb84d','#7f9bff']),rot:0});
+    bullets.push({x:ox,y:oy,vx:Math.cos(s.ang)*sp,vy:Math.sin(s.ang)*sp,dmg:0.55*ST.sdmg*ST.dmg*(Math.random()<ST.scrit?3:1),r:5*U,pierce:0,life:2,t:0,hit:[],kind:'gummy',sentry:1,home:1,col:pick(['#ff4d6d','#4dff88','#ffb84d','#7f9bff']),rot:0});
     if(thr('sen',60))tone({w:'triangle',f:rnd(480,560),f2:260,t:.06,v:.05})}}})}
 function absorb(f){if(queue.length>=ST.cap){fullBlink=1;SFX.full();return false}
  queue.push({v:f.v,col:f.col,sh:f.sh});SFX.fluff(fluffChain++);fluffChainT=0.45;gulp=1;return true}
 function updBots(dt){
  bots.forEach((b,i)=>{let best=null,bd=1e9;for(const f of fluffs){if(f.z>14)continue;const d=(f.x-b.x)**2+(f.y-b.y)**2;if(d<bd){bd=d;best=f}}
   let tx,ty;if(best&&queue.length<ST.cap){tx=best.x;ty=best.y}else{tx=W*(0.2+i*0.12)+Math.sin(tAll+i)*20;ty=L.gb-18}
-  const dx=tx-b.x,dy=ty-b.y,d=Math.hypot(dx,dy)||1,sp=170*U;b.vx=lerp(b.vx,dx/d*sp*Math.min(1,d/20),Math.min(1,dt*6));b.vy=lerp(b.vy,dy/d*sp*Math.min(1,d/20),Math.min(1,dt*6));
+  const dx=tx-b.x,dy=ty-b.y,d=Math.hypot(dx,dy)||1,sp=150*U*ST.botspd;b.vx=lerp(b.vx,dx/d*sp*Math.min(1,d/20),Math.min(1,dt*6));b.vy=lerp(b.vy,dy/d*sp*Math.min(1,d/20),Math.min(1,dt*6));
   b.x+=b.vx*dt;b.y+=b.vy*dt;b.x=clamp(b.x,10,W-10);b.y=clamp(b.y,L.gt+20,L.gb);
-  for(let k=fluffs.length-1;k>=0;k--){const f=fluffs[k];if(f.z<16&&Math.hypot(f.x-b.x,f.y-b.y)<22*U){if(absorb(f)){fluffs.splice(k,1);part({k:'line',x:b.x,y:b.y-10,vx:(L.cx-b.x)*2,vy:(L.ft-b.y)*2,len:20,col:'#8ff0ff',life:.2})}}}})}
+  for(let k=fluffs.length-1;k>=0;k--){const f=fluffs[k];if(f.z<16&&Math.hypot(f.x-b.x,f.y-b.y)<22*U*ST.botr){if(absorb(f)){fluffs.splice(k,1);part({k:'line',x:b.x,y:b.y-10,vx:(L.cx-b.x)*2,vy:(L.ft-b.y)*2,len:20,col:'#8ff0ff',life:.2})}}}})}
 
 // ================= FLUFF / VACUUM =================
 function updFluff(dt,vac){
@@ -618,10 +646,10 @@ function updFluff(dt,vac){
   f.vz-=900*dt;f.z+=f.vz*dt;if(f.z<=0){f.z=0;if(Math.abs(f.vz)>60){f.vz*=-0.42;f.vx*=0.7;f.vy*=0.7}else f.vz=0;const fr=Math.pow(0.03,dt);f.vx*=fr;f.vy*=fr}
   const dx=nx-f.x,dy=ny-f.y,d=Math.hypot(dx,dy)||1;
   let force=0;
-  if(vac>0&&d<reach&&queue.length<ST.cap)force=vac*pull*900*U*(1-0.6*d/reach);
+  if(vac>0&&d<reach&&queue.length<ST.cap)force=vac*pull*VAC_F*U*(1-0.6*d/reach)*ST.fan;
   if(ST.mag&&mode==='play')force+=ST.mag*70*U;
   if(force>0){f.vx+=(dx/d*force+(-dy/d)*force*0.35*Math.sin(f.wob))*dt;f.vy+=(dy/d*force)*dt;if(vac>0&&d<reach){f.z=lerp(f.z,10+6*Math.sin(tAll*8+f.wob),Math.min(1,dt*3));f.vz=0}
-   const sp=Math.hypot(f.vx,f.vy),mx=(500+300*vac)*U;if(sp>mx){f.vx*=mx/sp;f.vy*=mx/sp}}
+   const sp=Math.hypot(f.vx,f.vy),mx=(240+220*vac)*U*ST.fan;if(sp>mx){f.vx*=mx/sp;f.vy*=mx/sp}}
   f.x+=f.vx*dt;f.y+=f.vy*dt;
   if(f.y<L.gt+10){f.y=L.gt+10;f.vy=Math.abs(f.vy)*.4}if(f.x<8){f.x=8;f.vx=Math.abs(f.vx)*.5}if(f.x>W-8){f.x=W-8;f.vx=-Math.abs(f.vx)*.5}
   if(f.y>ny)f.y=ny;
@@ -637,10 +665,10 @@ function updFactory(dt){
  const spd=1;
  presses.forEach((p,i)=>{p.x=L.px[i];
   if(!p.busy&&queue.length){p.item=queue.shift();p.busy=true;p.t=0;p.sl=false}
-  if(p.busy){p.t+=dt*ST.press*spd/0.42;
+  if(p.busy){p.t+=dt*ST.press*spd/PRESS_T;
    if(!p.sl&&p.t>=0.4){p.sl=true;SFX.press();shake+=0.9;
     const gold=Math.random()<ST.gold;const v=p.item.v*ST.canV*ST.label*(gold?10:1)*ST.pmult;
-    cans.push({x:p.x,y:L.beltY-12*U,z:0,vz:150,v,gold,sh:p.item.sh,st:'belt',col:p.item.col,rot:0});
+    cans.push({x:p.x,y:L.beltY-12*U,z:0,vz:150,v,gold,sh:p.item.sh,st:'belt',col:p.item.col,rot:0});if(Math.random()<ST.dbl){cans.push({x:p.x-14*U,y:L.beltY-12*U,z:0,vz:220,v,gold:false,sh:p.item.sh,st:'belt',col:p.item.col,rot:0});part({k:'text',x:p.x,y:L.beltY-44*U,vx:0,vy:-50,s:14*U,str:'x2!',col:'#7dff9a',life:.6})}
     for(let k=0;k<5;k++)part({k:'steam',x:p.x+rnd(-14,14)*U,y:L.beltY-14*U,vx:rnd(-60,60),vy:rnd(-60,-20),r:rnd(6,10)*U,life:rnd(.4,.7)});
     if(gold){part({k:'text',x:p.x,y:L.beltY-40*U,vx:0,vy:-50,s:16*U,str:'GOLD!',col:'#ffe14d',life:.8});SFX.shiny()}}
    if(p.t>=1){p.busy=false}}});
@@ -662,11 +690,11 @@ function startShift(){
  sentries=[];for(let i=0;i<ST.sentries;i++)sentries.push({x:W*SSL[i],y:L.ft,cool:rnd(0,.6),ang:-Math.PI/2,rec:0});
  bots=[];for(let i=0;i<ST.bots;i++)bots.push({x:W*(0.2+i*0.12),y:L.gb-20,vx:0,vy:0});
  if(!owned(S.weapon))S.weapon='pistol';
- spawnAcc=0.7;stampT=rnd(9,16);mamaDone=!ST.mama;closeLost=0;closeHop=0;rainT=rnd(8,14);autoCD=0;shiftEarn=0;shiftPops=0;shiftCans=0;maxCombo=0;combo=0;truckLoad=0;escaped=0;lost=0;
+ spawnAcc=0.7;stampT=rnd(9,16);mamaDone=!ST.mama;mamaLeft=ST.mama?ST.mamas:0;closeLost=0;closeHop=0;rainT=rnd(8,14);autoCD=0;shiftEarn=0;shiftPops=0;shiftCans=0;maxCombo=0;combo=0;truckLoad=0;escaped=0;lost=0;
  setBanner(`SHIFT ${S.day}`,'CLOCK IN!');SFX.bell();musMode='play';hintT=S.day<=2?8:0;
  hideUI();$('pbtn').classList.add('on')}
 function endShift(){mode='outro';outroT=0;touch.on=false;beamOn=false;setBanner('CLOSING TIME!','vacuum off · presses finish the hopper','#ff8cc0');SFX.over();
- tone({w:'square',f:880,t:.6,v:.06,lp:2500});tone({w:'square',f:1175,t:.6,v:.05,lp:2500,d:.05});memo2('close','Closing time','When the whistle blows, the blaster and vacuum shut off. The presses only finish what is already in the hopper. Anything left in the hopper or on the field when the countdown ends is lost. Vacuum before the whistle!')}
+ tone({w:'square',f:880,t:.6,v:.06,lp:2500});tone({w:'square',f:1175,t:.6,v:.05,lp:2500,d:.05});}
 function closeUp(){
  // whatever is still in the hopper or on the field is gone
  closeHop=queue.length;closeLost=fluffs.length;
@@ -698,14 +726,14 @@ function pickType(){if(ST.rainbow&&Math.random()<0.004)return'rainbow';if(Math.r
  let s=w.reduce((a,b)=>a+b[1],0)*Math.random();for(const x of w){s-=x[1];if(s<=0)return x[0]}return'pink'}
 function updGame(dt){
  if(mode==='play'){shiftT-=dt;hintT=Math.max(0,hintT-dt);if(shiftT<=0){shiftT=0;endShift()}
-  const maxA=Math.min(14+2*S.day,40);spawnAcc+=dt*ST.spawn*(1+0.05*(S.day-1));
+  const maxA=Math.min(14+2*S.day,40)+ST.crowd;spawnAcc+=dt*ST.spawn*(1+0.05*(S.day-1));
   while(spawnAcc>=1){spawnAcc-=1;if(critters.length<maxA){const c=spawnCritter(pickType());if(c.t.shiny)part({k:'text',x:c.x,y:c.y-40,vx:0,vy:-30,s:14*U,str:'✦',col:'#ffe14d',life:.8})}}
   if(ST.horde){stampT-=dt;if(stampT<=0){stampT=[0,22,13,8][ST.horde]*rnd(.8,1.2);const dir=Math.random()<.5?1:-1;const n=6+3*ST.horde;setBanner('STAMPEDE!','','#6be37a');tone({w:'sawtooth',f:200,f2:400,t:.4,v:.08,lp:1500});
    for(let k=0;k<n;k++){const c=spawnCritter(Math.random()<.4&&ST.mint?'mint':'pink',{x:dir>0?-30-k*26:W+30+k*26,y:rnd(L.gt+30,L.gb-30),dash:dir,rest:k*0.05,sp:1});c.stay=99}}}
   if(ST.rain){rainT-=dt;if(rainT<=0){rainT=rnd(16,22)/(0.6+0.4*ST.rain);setBanner('PLUSH RAIN!','','#39d0ff');const n=3+2*ST.rain;for(let k=0;k<n;k++){const c=spawnCritter(pickType(),{x:rnd(40,W-40),y:rnd(L.gt+40,L.gb-30),sp:1,rest:.4});c.z=rnd(320,520);c.vz=0;c.fall=true}}}
-  if(!mamaDone&&shiftT<shiftLen*0.6){mamaDone=true;spawnCritter('mama',{x:W/2,y:L.gt+30,rest:.5});SFX.boss();shake+=10;setBanner('MAMA PUFF!','she is enormous','#ff8cc0')}
+  if(mamaLeft>0&&shiftT<shiftLen*(0.65-0.12*(ST.mamas-mamaLeft))){mamaLeft--;spawnCritter('mama',{x:W/2,y:L.gt+30,rest:.5});SFX.boss();shake+=10;setBanner('MAMA PUFF!','she is enormous','#ff8cc0')}
  }
- if(mode==='outro'){outroT+=dt;if(outroT>=CLOSE_T){closeUp();showResults()}}
+ if(mode==='outro'){outroT+=dt;if(outroT>=ST.closeT){closeUp();showResults()}}
  const firing=mode==='play'&&touch.on;
  // aim
  if(touch.on&&mode==='play'){let a=Math.atan2(touch.y-L.can.y,touch.x-L.can.x);if(a>0)a=a>Math.PI/2?-Math.PI+0.12:-0.12;a=clamp(a,-Math.PI+0.12,-0.12);let d=a-cannon.ang;cannon.ang+=d*Math.min(1,dt*28)}
@@ -901,10 +929,10 @@ function drawHUD(){
   const p=clamp(shiftT/shiftLen,0,1);rr(ctx,cx-cw/2+8,t+26,cw-16,12,6);ctx.fillStyle='#e9dcf6';ctx.fill();
   if(p>0){rr(ctx,cx-cw/2+8,t+26,Math.max(12,(cw-16)*p),12,6);ctx.fillStyle=p<0.2&&Math.sin(tAll*12)>0?'#ff5f8a':'#ffc93c';ctx.fill()}
   ctx.lineWidth=2.5;rr(ctx,cx-cw/2+8,t+26,cw-16,12,6);ctx.stroke();
-  ctx.font=`900 13px ${FONT}`;ctx.fillStyle=INK;ctx.textAlign='center';ctx.textBaseline='middle';ctx.fillText(mode==='outro'?`CLOSING · ${Math.max(0,Math.ceil(CLOSE_T-outroT))}s`:`DAY ${S.day} · ${Math.ceil(shiftT)}s`,cx,t+14);
+  ctx.font=`900 13px ${FONT}`;ctx.fillStyle=INK;ctx.textAlign='center';ctx.textBaseline='middle';ctx.fillText(mode==='outro'?`CLOSING · ${Math.max(0,Math.ceil(ST.closeT-outroT))}s`:`DAY ${S.day} · ${Math.ceil(shiftT)}s`,cx,t+14);
   const qy=t+50,qw=cw-24,qx=cx-qw/2;rr(ctx,qx,qy,qw,22,11);ctx.fillStyle=mode==='outro'?'#ffd0e4':'#fff';ctx.fill();ctx.lineWidth=3;ctx.strokeStyle=INK;ctx.stroke();
-  ctx.font=`900 12px ${FONT}`;ctx.fillStyle=INK;ctx.fillText(mode==='outro'?`HOPPER ${queue.length} LEFT · FIELD ${fluffs.length}`:`TODAY $${fmt(shiftEarn)}`,cx,qy+12)}
- if(mode==='outro'){const k=CLOSE_T-outroT,n=Math.max(0,Math.ceil(k)),fr=k-Math.floor(k);ctx.globalAlpha=0.35+0.65*fr;otext(String(n),W/2,L.gt+(L.gb-L.gt)*0.45,(64+40*fr)*U,n<=3?'#ff5f8a':'#fff');ctx.globalAlpha=1;
+  ctx.font=`900 12px ${FONT}`;ctx.fillStyle=INK;ctx.fillText(mode==='outro'?`HOPPER ${queue.length} · FIELD ${fluffs.length}`:`TODAY $${fmt(shiftEarn)}`,cx,qy+12)}
+ if(mode==='outro'){const k=ST.closeT-outroT,n=Math.max(0,Math.ceil(k)),fr=k-Math.floor(k);ctx.globalAlpha=0.35+0.65*fr;otext(String(n),W/2,L.gt+(L.gb-L.gt)*0.45,(64+40*fr)*U,n<=3?'#ff5f8a':'#fff');ctx.globalAlpha=1;
   if(n!==drawHUD.lastN){drawHUD.lastN=n;if(n>0&&n<=5)tone({w:'square',f:n<=3?1046:784,t:.08,v:.05,lp:3000})}}
  // combo
  if(combo>=3){const s=1+comboPulse*0.35;otext(`${combo} COMBO`,W/2,L.hud+40,26*u*s,`hsl(${(combo*22)%360},100%,72%)`);if(ST.combo)otext(`+${Math.round(Math.min(ST.combo*combo,1.8)*100)}% value`,W/2,L.hud+64,12*u,'#fff')}
@@ -997,7 +1025,7 @@ function openSheet(n){selN=n;SFX.ui();camT={x:n.x*G,y:n.y*G+H*0.16/TZ};const l=l
  $('sN').textContent=av||l?n.name:'Locked skill';$('sBr').textContent=BR[n.br][1];$('sBr').style.background=BR[n.br][0];$('sBr').style.color=INK;
  $('sD').textContent=av||l?n.line.desc:'Buy a connected upgrade to reveal this one.';
  const maxed=l>=n.max;
- const ln=n.line,k=n.k;$('sFx').innerHTML=av||l?(ln.max>1?`<div>Line total now: <b>${ln.fx(lv(ln.id))}</b></div>`+(l?'':`<div>After this: <b>${ln.fx(lv(ln.id)+1)}</b></div>`)+`<div style="opacity:.7">Upgrade ${k} of ${ln.max} in this line</div>`:`<div><b>${ln.fx(l?1:1)}</b></div>`):'<div>???</div>';
+ const ln=n.line,k=n.k;$('sFx').innerHTML=av||l?(ln.max>1?`<div>Line total now: <b>${ln.fx(lv(ln.id))}</b></div>`+(l?'':`<div>After this: <b>${ln.fx(lv(ln.id)+1)}</b></div>`)+`<div style="opacity:.7">Upgrade ${k} of ${ln.max} in this line</div>`+(n.pres?'':`<div style="opacity:.6;font-size:13px">Each R&amp;D upgrade you own raises R&amp;D prices 5%. Selling resets prices.</div>`):`<div><b>${ln.fx(l?1:1)}</b></div>`):'<div>???</div>';
  $('sP').innerHTML=n.line.max>1?Array.from({length:n.line.max},(_,i)=>`<i class="${i<lv(n.line.id)?'f':''}"></i>`).join(''):'';
  const b=$('sBuy');if(n.id==='core'||n.id==='p_core'){b.style.display='none'}else{b.style.display='';const c=costOf(n),locked=n.id==='p_exit'&&!exitReady();b.textContent=maxed?'OWNED ✓':!av?'LOCKED':locked?'MAX EVERYTHING ELSE':`BUY  ${priceTag(n,c)}`;b.className='btn '+(maxed||!av||locked?'ghost':cur(n)>=c?'grn':'ghost')}
  $('sheet').classList.add('on')}
@@ -1217,7 +1245,8 @@ window.addEventListener('keydown',e=>{if(e.key==='Escape'){if(paused)$('bRes').o
 
 // ================= LOOP =================
 let last=performance.now();
-function frame(now){let dt=Math.min(0.05,(now-last)/1000);last=now;tAll+=dt;
+function frame(now){try{frameInner(now)}catch(e){console.error(e)}requestAnimationFrame(frame)}
+function frameInner(now){let dt=Math.min(0.05,(now-last)/1000);last=now;tAll+=dt;
  if(mode!=='title'&&!paused&&!document.hidden)S.time=(S.time||0)+dt;
  shake*=Math.pow(0.0005,dt);flashA=Math.max(0,flashA-dt*3);
  if(!paused){
@@ -1231,8 +1260,7 @@ function frame(now){let dt=Math.min(0.05,(now-last)/1000);last=now;tAll+=dt;
  ctx.setTransform(DPR,0,0,DPR,0,0);
  if(mode==='tree')drawTree();else if(mode==='story')drawStory(paused?0:dt);else drawGame();
  if(slotOpen){updSlot(dt);drawSlot()}
- drawDoors();
- requestAnimationFrame(frame)}
+ drawDoors()}
 window.addEventListener('resize',()=>{resize();if(slotOpen)resizeSlot()});
 resize();syncPrefs();
 if(S.day>1||S.money>0||S.sells>0){$('bStart').textContent='CONTINUE';$('bNew').style.display='';$('tagl').textContent=(S.ended?'👑 Retired legend · ':'')+`Day ${S.day} · 🎟️ ${fmt(S.tickets||0)} · ${hrs(S.time||0)} played`}

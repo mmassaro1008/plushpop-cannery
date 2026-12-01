@@ -11,7 +11,8 @@ Open `index.html` in any modern browser. On a phone, the game is designed for po
 - **Hold** anywhere to blast toward your finger.
 - **Let go** to switch on the vacuum and slurp up fluff.
 - Fluff fills the hopper, the press stamps cans, and the truck pays you.
-- **Closing time:** when the shift timer runs out, an 8-second countdown starts. The blaster and vacuum shut off and the presses only finish what's already in the hopper. Anything left in the hopper or on the field is lost, so time your vacuuming before the whistle.
+- **Slow start:** the presses and vacuum start slow; upgrades speed them up.
+- **Closing time:** when the shift timer runs out, an 8-second countdown starts (the Night Shift upgrade adds more). The blaster and vacuum shut off and the presses only finish what's already in the hopper. Anything left in the hopper or on the field is lost, so time your vacuuming before the whistle.
 - Each day the critters get tougher and their fluff gets richer.
 
 ### Host it free with GitHub Pages
@@ -23,8 +24,9 @@ Open `index.html` in any modern browser. On a phone, the game is designed for po
 ## Features
 
 - **Story intro:** a short illustrated intro on first launch, which you can replay from the pause menu.
-- **R&D skill tree:** 278 single-purchase upgrades across five branches (Blaster, Vacuum, Factory, Critters, Automation), revealed as you buy. Drag to pan; use the + / − buttons or the mouse wheel to zoom.
+- **R&D skill tree:** 468 single-purchase upgrades across five branches (Blaster, Vacuum, Factory, Critters, Automation), revealed as you buy. Drag to pan; use the + / − buttons or the mouse wheel to zoom.
 - **Golden Tickets:** every R&D purchase earns tickets. Pricier upgrades earn more.
+- **Price inflation:** every R&D upgrade you own raises all R&D prices by 5%, so the order you buy in matters. Selling resets prices.
 - **Sell the Cannery:** from Day 10, reset cash, R&D and days to start fresh in a new valley. Every upgrade you rebuy earns tickets again.
 - **The Boardroom:** 98 permanent single-purchase upgrades bought with tickets, ending in **Golden Retirement**.
 - **Lucky Lever:** a slot machine that unlocks on Day 12.
@@ -40,13 +42,13 @@ Open `index.html` in any modern browser. On a phone, the game is designed for po
 
 ### Tuning the economy
 
-All balance numbers live between the `//@ECON-START` and `//@ECON-END` markers in `index.html`: upgrade lines (how many upgrades each has, prices, effects), the Boardroom, the ticket formula, closing time and critter scaling. The simulator reads that same section, so after changing numbers run:
+All balance numbers live between the `//@ECON-START` and `//@ECON-END` markers in `index.html`: upgrade lines (how many upgrades each has, prices, effects), the Boardroom, the ticket formula, price inflation (`INF`), press and vacuum base speeds (`PRESS_T`, `VAC_F`), closing time and critter scaling (`HPA`, `HPB`, `VALG`). The simulator reads that same section, so after changing numbers run:
 
 ```bash
 node tools/sim.js
 ```
 
-It prints each simulated cannery and the total hours to Golden Retirement (currently about 90–113 hours, depending on how long a player keeps going before selling). Optional settings:
+It prints each simulated cannery and the total hours to Golden Retirement (currently about 200–220 hours). Optional settings:
 
 ```bash
 IDLE=6 node tools/sim.js            # sells sooner after purchases dry up
